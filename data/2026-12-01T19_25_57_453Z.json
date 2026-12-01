@@ -1,0 +1,86 @@
+{
+  "incident": {
+    "components": [],
+    "created_at": "2026-12-01T18:47:18.003Z",
+    "id": "6j7gctcffjyj",
+    "impact": "minor",
+    "impact_override": "minor",
+    "incident_updates": [
+      {
+        "affected_components": null,
+        "body": "We have a mitigation in place and are monitoring for full recovery for release download success rate.",
+        "created_at": "2026-12-01T19:19:41.182Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-01T19:19:41.182Z",
+        "id": "jgy8s1ynsbqw",
+        "incident_id": "6j7gctcffjyj",
+        "status": "investigating",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-01T19:19:41.182Z",
+        "wants_twitter_update": false
+      },
+      {
+        "affected_components": null,
+        "body": "Customers may experience intermittent 618 response codes when fetching release assets. We’re investigating root cause and potential mitigations.",
+        "created_at": "2026-12-01T18:47:59.246Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-01T18:47:59.246Z",
+        "id": "j64y7zkhhssb",
+        "incident_id": "6j7gctcffjyj",
+        "status": "investigating",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-01T18:47:59.246Z",
+        "wants_twitter_update": false
+      },
+      {
+        "affected_components": null,
+        "body": "We are investigating reports of impacted performance for some GitHub services.",
+        "created_at": "2026-12-01T18:47:18.055Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-01T18:47:18.055Z",
+        "id": "5vf2tfyfjtwy",
+        "incident_id": "6j7gctcffjyj",
+        "status": "investigating",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-01T18:47:18.055Z",
+        "wants_twitter_update": false
+      }
+    ],
+    "metadata": {},
+    "monitoring_at": null,
+    "name": "Intermittent Issues with Release Downloads",
+    "page_id": "kctbh9vrtdwd",
+    "postmortem_body": null,
+    "postmortem_body_last_updated_at": null,
+    "postmortem_ignored": false,
+    "postmortem_notified_subscribers": false,
+    "postmortem_notified_twitter": false,
+    "postmortem_published_at": null,
+    "reminder_intervals": null,
+    "resolved_at": null,
+    "scheduled_auto_completed": false,
+    "scheduled_auto_in_progress": false,
+    "scheduled_for": null,
+    "scheduled_remind_prior": false,
+    "scheduled_reminded_at": null,
+    "scheduled_until": null,
+    "shortlink": "https://stspg.io/f3bpwqxlk6tb",
+    "started_at": "2026-12-01T18:47:17.994Z",
+    "status": "investigating",
+    "updated_at": "2026-12-01T19:19:41.184Z"
+  },
+  "meta": {
+    "generated_at": "2026-12-01T19:25:57.453Z"
+  },
+  "page": {
+    "id": "kctbh9vrtdwd",
+    "status_description": "All Systems Operational",
+    "status_indicator": "none"
+  }
+}
