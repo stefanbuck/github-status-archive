@@ -1,0 +1,71 @@
+{
+  "incident": {
+    "components": [],
+    "created_at": "2026-12-02T12:37:44.462Z",
+    "id": "4vb3myg6142y",
+    "impact": "minor",
+    "impact_override": "minor",
+    "incident_updates": [
+      {
+        "affected_components": null,
+        "body": "<br />We are investigating elevated error rates affecting requests to the MAI-Code-2 model. Some users may experience failed requests or temporary service unavailability.<br />Our engineering team is actively investigating the issue and working to restore normal service. We will provide updates as more information becomes available.<br />",
+        "created_at": "2026-12-02T12:40:36.916Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-02T12:40:36.916Z",
+        "id": "9rng9f9p0p4y",
+        "incident_id": "4vb3myg6142y",
+        "status": "monitoring",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-02T12:40:36.916Z",
+        "wants_twitter_update": false
+      },
+      {
+        "affected_components": null,
+        "body": "We are investigating reports of impacted performance for some GitHub services.",
+        "created_at": "2026-12-02T12:37:44.525Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-02T12:37:44.525Z",
+        "id": "tbc8jrv7gykq",
+        "incident_id": "4vb3myg6142y",
+        "status": "investigating",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-02T12:37:44.525Z",
+        "wants_twitter_update": false
+      }
+    ],
+    "metadata": {},
+    "monitoring_at": "2026-12-02T12:40:36.916Z",
+    "name": "Disruption with some GitHub services",
+    "page_id": "kctbh9vrtdwd",
+    "postmortem_body": null,
+    "postmortem_body_last_updated_at": null,
+    "postmortem_ignored": false,
+    "postmortem_notified_subscribers": false,
+    "postmortem_notified_twitter": false,
+    "postmortem_published_at": null,
+    "reminder_intervals": null,
+    "resolved_at": null,
+    "scheduled_auto_completed": false,
+    "scheduled_auto_in_progress": false,
+    "scheduled_for": null,
+    "scheduled_remind_prior": false,
+    "scheduled_reminded_at": null,
+    "scheduled_until": null,
+    "shortlink": "https://stspg.io/pf9wn8kj0jh1",
+    "started_at": "2026-12-02T12:37:44.458Z",
+    "status": "monitoring",
+    "updated_at": "2026-12-02T12:40:36.943Z"
+  },
+  "meta": {
+    "generated_at": "2026-12-02T12:44:43.992Z"
+  },
+  "page": {
+    "id": "kctbh9vrtdwd",
+    "status_description": "All Systems Operational",
+    "status_indicator": "none"
+  }
+}
