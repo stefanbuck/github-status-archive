@@ -1,0 +1,152 @@
+{
+  "incident": {
+    "components": [
+      {
+        "created_at": "2019-11-13T18:00:24.256Z",
+        "description": "Real time HTTP callbacks of user-generated and system events",
+        "group_id": null,
+        "id": "4230lsnqdsld",
+        "name": "Webhooks",
+        "page_id": "kctbh9vrtdwd",
+        "position": 2,
+        "showcase": true,
+        "start_date": null,
+        "status": "degraded_performance",
+        "updated_at": "2026-12-02T16:26:01.720Z"
+      },
+      {
+        "created_at": "2019-11-13T18:02:19.432Z",
+        "description": "Workflows, Compute and Orchestration for GitHub Actions",
+        "group_id": null,
+        "id": "br0l2tvcx85d",
+        "name": "Actions",
+        "page_id": "kctbh9vrtdwd",
+        "position": 7,
+        "showcase": true,
+        "start_date": null,
+        "status": "partial_outage",
+        "updated_at": "2026-12-02T16:34:26.697Z"
+      }
+    ],
+    "created_at": "2026-12-02T16:26:01.677Z",
+    "id": "121bhnw0ptrb",
+    "impact": "major",
+    "impact_override": "major",
+    "incident_updates": [
+      {
+        "affected_components": [
+          {
+            "code": "4230lsnqdsld",
+            "name": "Webhooks",
+            "new_status": "degraded_performance",
+            "old_status": "degraded_performance"
+          },
+          {
+            "code": "br0l2tvcx85d",
+            "name": "Actions",
+            "new_status": "partial_outage",
+            "old_status": "degraded_performance"
+          }
+        ],
+        "body": "Actions is experiencing degraded availability. We are continuing to investigate.",
+        "created_at": "2026-12-02T16:34:26.747Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-02T16:34:26.747Z",
+        "id": "lqtl0lr5hj2t",
+        "incident_id": "121bhnw0ptrb",
+        "status": "investigating",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-02T16:34:26.747Z",
+        "wants_twitter_update": false
+      },
+      {
+        "affected_components": [
+          {
+            "code": "4230lsnqdsld",
+            "name": "Webhooks",
+            "new_status": "degraded_performance",
+            "old_status": "degraded_performance"
+          },
+          {
+            "code": "br0l2tvcx85d",
+            "name": "Actions",
+            "new_status": "degraded_performance",
+            "old_status": "degraded_performance"
+          }
+        ],
+        "body": "We are investigating delays with Webhooks and Actions workflows.",
+        "created_at": "2026-12-02T16:29:48.809Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-02T16:29:48.809Z",
+        "id": "0r5xjl15ry5l",
+        "incident_id": "121bhnw0ptrb",
+        "status": "investigating",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-02T16:29:48.809Z",
+        "wants_twitter_update": false
+      },
+      {
+        "affected_components": [
+          {
+            "code": "4230lsnqdsld",
+            "name": "Webhooks",
+            "new_status": "degraded_performance",
+            "old_status": "operational"
+          },
+          {
+            "code": "br0l2tvcx85d",
+            "name": "Actions",
+            "new_status": "degraded_performance",
+            "old_status": "operational"
+          }
+        ],
+        "body": "We are investigating reports of degraded performance for Actions and Webhooks",
+        "created_at": "2026-12-02T16:26:01.795Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-02T16:26:01.795Z",
+        "id": "zs7xjfnw1wf8",
+        "incident_id": "121bhnw0ptrb",
+        "status": "investigating",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-02T16:26:01.795Z",
+        "wants_twitter_update": false
+      }
+    ],
+    "metadata": {},
+    "monitoring_at": null,
+    "name": "Incident with Webhooks and Actions",
+    "page_id": "kctbh9vrtdwd",
+    "postmortem_body": null,
+    "postmortem_body_last_updated_at": null,
+    "postmortem_ignored": false,
+    "postmortem_notified_subscribers": false,
+    "postmortem_notified_twitter": false,
+    "postmortem_published_at": null,
+    "reminder_intervals": null,
+    "resolved_at": null,
+    "scheduled_auto_completed": false,
+    "scheduled_auto_in_progress": false,
+    "scheduled_for": null,
+    "scheduled_remind_prior": false,
+    "scheduled_reminded_at": null,
+    "scheduled_until": null,
+    "shortlink": "https://stspg.io/1vhl5mtky7g3",
+    "started_at": "2026-12-02T16:26:01.671Z",
+    "status": "investigating",
+    "updated_at": "2026-12-02T16:34:26.750Z"
+  },
+  "meta": {
+    "generated_at": "2026-12-02T16:38:47.092Z"
+  },
+  "page": {
+    "id": "kctbh9vrtdwd",
+    "status_description": "Minor Service Outage",
+    "status_indicator": "minor"
+  }
+}
