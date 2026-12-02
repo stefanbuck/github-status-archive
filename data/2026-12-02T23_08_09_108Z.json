@@ -1,0 +1,101 @@
+{
+  "incident": {
+    "components": [],
+    "created_at": "2026-12-02T22:24:24.874Z",
+    "id": "fz3np48rbd0h",
+    "impact": "minor",
+    "impact_override": "minor",
+    "incident_updates": [
+      {
+        "affected_components": null,
+        "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+        "created_at": "2026-12-02T23:06:36.421Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-02T23:06:36.421Z",
+        "id": "b8y4qjl5m373",
+        "incident_id": "fz3np48rbd0h",
+        "status": "resolved",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-02T23:06:36.421Z",
+        "wants_twitter_update": false
+      },
+      {
+        "affected_components": null,
+        "body": "We are continuing to process the backlog and will provide another update within 30 minutes.",
+        "created_at": "2026-12-02T22:51:31.478Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-02T22:51:31.478Z",
+        "id": "g8gpr6yfflrk",
+        "incident_id": "fz3np48rbd0h",
+        "status": "investigating",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-02T22:51:31.478Z",
+        "wants_twitter_update": false
+      },
+      {
+        "affected_components": null,
+        "body": "We are investigating delays in notification delivery. Some notifications, including email, web and mobile notifications, may arrive more than an hour late. We are working to process the backlog and will provide another update within 30 minutes.",
+        "created_at": "2026-12-02T22:25:05.170Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-02T22:25:05.170Z",
+        "id": "bn8lbys7t5q8",
+        "incident_id": "fz3np48rbd0h",
+        "status": "investigating",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-02T22:25:05.170Z",
+        "wants_twitter_update": false
+      },
+      {
+        "affected_components": null,
+        "body": "We are investigating reports of impacted performance for some GitHub services.",
+        "created_at": "2026-12-02T22:24:24.932Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-02T22:24:24.932Z",
+        "id": "lvx07rfmn5xg",
+        "incident_id": "fz3np48rbd0h",
+        "status": "investigating",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-02T22:24:24.932Z",
+        "wants_twitter_update": false
+      }
+    ],
+    "metadata": {},
+    "monitoring_at": null,
+    "name": "Disruption with some GitHub services",
+    "page_id": "kctbh9vrtdwd",
+    "postmortem_body": null,
+    "postmortem_body_last_updated_at": null,
+    "postmortem_ignored": false,
+    "postmortem_notified_subscribers": false,
+    "postmortem_notified_twitter": false,
+    "postmortem_published_at": null,
+    "reminder_intervals": null,
+    "resolved_at": "2026-12-02T23:06:36.421Z",
+    "scheduled_auto_completed": false,
+    "scheduled_auto_in_progress": false,
+    "scheduled_for": null,
+    "scheduled_remind_prior": false,
+    "scheduled_reminded_at": null,
+    "scheduled_until": null,
+    "shortlink": "https://stspg.io/y9p49lzj0f3f",
+    "started_at": "2026-12-02T22:24:24.867Z",
+    "status": "resolved",
+    "updated_at": "2026-12-02T23:06:36.535Z"
+  },
+  "meta": {
+    "generated_at": "2026-12-02T23:08:09.108Z"
+  },
+  "page": {
+    "id": "kctbh9vrtdwd",
+    "status_description": "All Systems Operational",
+    "status_indicator": "none"
+  }
+}
