@@ -1,0 +1,32 @@
+{
+  "component": {
+    "created_at": "2026-04-17T12:33:08.827Z",
+    "description": null,
+    "group_id": null,
+    "id": "cnnb39dkkk82",
+    "name": "Copilot AI Model Providers",
+    "page_id": "kctbh9vrtdwd",
+    "position": 12,
+    "showcase": true,
+    "start_date": "2026-04-17T00:00:00.000Z",
+    "status": "degraded_performance",
+    "updated_at": "2026-12-03T11:49:50.433Z"
+  },
+  "component_update": {
+    "component_id": "cnnb39dkkk82",
+    "component_type": "Component",
+    "created_at": "2026-12-03T11:49:50.446Z",
+    "id": "7jcqkk15mx03",
+    "new_status": "degraded_performance",
+    "old_status": "partial_outage",
+    "state": "sn_created"
+  },
+  "meta": {
+    "generated_at": "2026-12-03T11:52:21.381Z"
+  },
+  "page": {
+    "id": "kctbh9vrtdwd",
+    "status_description": "Partially Degraded Service",
+    "status_indicator": "minor"
+  }
+}
