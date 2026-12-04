@@ -1,0 +1,99 @@
+{
+  "incident": {
+    "components": [
+      {
+        "created_at": "2019-11-13T18:02:19.432Z",
+        "description": "Workflows, Compute and Orchestration for GitHub Actions",
+        "group_id": null,
+        "id": "br0l2tvcx85d",
+        "name": "Actions",
+        "page_id": "kctbh9vrtdwd",
+        "position": 7,
+        "showcase": true,
+        "start_date": null,
+        "status": "degraded_performance",
+        "updated_at": "2026-12-04T01:00:28.135Z"
+      }
+    ],
+    "created_at": "2026-12-04T01:00:28.085Z",
+    "id": "v78mpshn6902",
+    "impact": "minor",
+    "impact_override": "minor",
+    "incident_updates": [
+      {
+        "affected_components": [
+          {
+            "code": "br0l2tvcx85d",
+            "name": "Actions",
+            "new_status": "degraded_performance",
+            "old_status": "degraded_performance"
+          }
+        ],
+        "body": "We are observing sporadic errors and timeouts accessing some GitHub services. We are also observing delays starting about 2% of Actions runs. We are investigating.",
+        "created_at": "2026-12-04T01:06:24.139Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-04T01:06:24.139Z",
+        "id": "p34sb0ksdklh",
+        "incident_id": "v78mpshn6902",
+        "status": "investigating",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-04T01:06:24.139Z",
+        "wants_twitter_update": false
+      },
+      {
+        "affected_components": [
+          {
+            "code": "br0l2tvcx85d",
+            "name": "Actions",
+            "new_status": "degraded_performance",
+            "old_status": "operational"
+          }
+        ],
+        "body": "We are investigating reports of degraded performance for Actions",
+        "created_at": "2026-12-04T01:00:28.177Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-04T01:00:28.177Z",
+        "id": "jqpk2p6wz6qs",
+        "incident_id": "v78mpshn6902",
+        "status": "investigating",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-04T01:00:28.177Z",
+        "wants_twitter_update": false
+      }
+    ],
+    "metadata": {},
+    "monitoring_at": null,
+    "name": "Incident with Actions",
+    "page_id": "kctbh9vrtdwd",
+    "postmortem_body": null,
+    "postmortem_body_last_updated_at": null,
+    "postmortem_ignored": false,
+    "postmortem_notified_subscribers": false,
+    "postmortem_notified_twitter": false,
+    "postmortem_published_at": null,
+    "reminder_intervals": null,
+    "resolved_at": null,
+    "scheduled_auto_completed": false,
+    "scheduled_auto_in_progress": false,
+    "scheduled_for": null,
+    "scheduled_remind_prior": false,
+    "scheduled_reminded_at": null,
+    "scheduled_until": null,
+    "shortlink": "https://stspg.io/ty2lj8g7ps5q",
+    "started_at": "2026-12-04T01:00:28.078Z",
+    "status": "investigating",
+    "updated_at": "2026-12-04T01:06:24.143Z"
+  },
+  "meta": {
+    "generated_at": "2026-12-04T01:13:40.031Z"
+  },
+  "page": {
+    "id": "kctbh9vrtdwd",
+    "status_description": "Partially Degraded Service",
+    "status_indicator": "minor"
+  }
+}
