@@ -1,0 +1,187 @@
+{
+  "incident": {
+    "components": [
+      {
+        "created_at": "2022-06-21T16:04:33.017Z",
+        "description": null,
+        "group_id": null,
+        "id": "pjmpxvq2cmr2",
+        "name": "Copilot",
+        "page_id": "kctbh9vrtdwd",
+        "position": 10,
+        "showcase": true,
+        "start_date": "2022-06-21T00:00:00.000Z",
+        "status": "operational",
+        "updated_at": "2026-12-10T19:00:32.123Z"
+      }
+    ],
+    "created_at": "2026-12-10T18:01:50.840Z",
+    "id": "t1q0vzcsl87y",
+    "impact": "minor",
+    "impact_override": "minor",
+    "incident_updates": [
+      {
+        "affected_components": [
+          {
+            "code": "pjmpxvq2cmr2",
+            "name": "Copilot",
+            "new_status": "operational",
+            "old_status": "operational"
+          }
+        ],
+        "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+        "created_at": "2026-12-10T19:00:35.538Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-10T19:00:35.538Z",
+        "id": "7hm041dftxft",
+        "incident_id": "t1q0vzcsl87y",
+        "status": "resolved",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-10T19:00:35.538Z",
+        "wants_twitter_update": false
+      },
+      {
+        "affected_components": [
+          {
+            "code": "pjmpxvq2cmr2",
+            "name": "Copilot",
+            "new_status": "operational",
+            "old_status": "degraded_performance"
+          }
+        ],
+        "body": "Copilot is operating normally.",
+        "created_at": "2026-12-10T19:00:32.185Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-10T19:00:32.185Z",
+        "id": "9sj61jhgqjkl",
+        "incident_id": "t1q0vzcsl87y",
+        "status": "monitoring",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-10T19:00:32.185Z",
+        "wants_twitter_update": false
+      },
+      {
+        "affected_components": [
+          {
+            "code": "pjmpxvq2cmr2",
+            "name": "Copilot",
+            "new_status": "degraded_performance",
+            "old_status": "degraded_performance"
+          }
+        ],
+        "body": "This issue is resolved. If you’re still seeing issues, fully restart your editor, CLI or Copilot app and try again.",
+        "created_at": "2026-12-10T19:00:17.422Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-10T19:00:17.422Z",
+        "id": "n08cpzwfwttt",
+        "incident_id": "t1q0vzcsl87y",
+        "status": "investigating",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-10T19:00:17.422Z",
+        "wants_twitter_update": false
+      },
+      {
+        "affected_components": [
+          {
+            "code": "pjmpxvq2cmr2",
+            "name": "Copilot",
+            "new_status": "degraded_performance",
+            "old_status": "degraded_performance"
+          }
+        ],
+        "body": "Server-side changes for GitHub Copilot are complete, and service metrics are showing signs of recovery. If you’re still seeing issues, fully restart your editor, CLI or Copilot app and try again.",
+        "created_at": "2026-12-10T18:35:42.497Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-10T18:35:42.497Z",
+        "id": "h2tpxww8sxqj",
+        "incident_id": "t1q0vzcsl87y",
+        "status": "investigating",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-10T18:35:42.497Z",
+        "wants_twitter_update": false
+      },
+      {
+        "affected_components": [
+          {
+            "code": "pjmpxvq2cmr2",
+            "name": "Copilot",
+            "new_status": "degraded_performance",
+            "old_status": "degraded_performance"
+          }
+        ],
+        "body": "Copilot is experiencing issues with models not appearing. Customers restarting their client may help or wait 30 minutes.",
+        "created_at": "2026-12-10T18:08:02.954Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-10T18:08:02.954Z",
+        "id": "wq51cfykhy86",
+        "incident_id": "t1q0vzcsl87y",
+        "status": "investigating",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-10T18:08:02.954Z",
+        "wants_twitter_update": false
+      },
+      {
+        "affected_components": [
+          {
+            "code": "pjmpxvq2cmr2",
+            "name": "Copilot",
+            "new_status": "degraded_performance",
+            "old_status": "operational"
+          }
+        ],
+        "body": "We are investigating reports of degraded performance for Copilot",
+        "created_at": "2026-12-10T18:01:50.944Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-10T18:01:50.944Z",
+        "id": "cm2zvtvhjvf8",
+        "incident_id": "t1q0vzcsl87y",
+        "status": "investigating",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-10T18:01:50.944Z",
+        "wants_twitter_update": false
+      }
+    ],
+    "metadata": {},
+    "monitoring_at": "2026-12-10T19:00:32.185Z",
+    "name": "Incident with Copilot",
+    "page_id": "kctbh9vrtdwd",
+    "postmortem_body": null,
+    "postmortem_body_last_updated_at": null,
+    "postmortem_ignored": false,
+    "postmortem_notified_subscribers": false,
+    "postmortem_notified_twitter": false,
+    "postmortem_published_at": null,
+    "reminder_intervals": null,
+    "resolved_at": "2026-12-10T19:00:35.538Z",
+    "scheduled_auto_completed": false,
+    "scheduled_auto_in_progress": false,
+    "scheduled_for": null,
+    "scheduled_remind_prior": false,
+    "scheduled_reminded_at": null,
+    "scheduled_until": null,
+    "shortlink": "https://stspg.io/1c77lncpsvrs",
+    "started_at": "2026-12-10T18:01:50.831Z",
+    "status": "resolved",
+    "updated_at": "2026-12-10T19:00:35.565Z"
+  },
+  "meta": {
+    "generated_at": "2026-12-10T19:29:41.384Z"
+  },
+  "page": {
+    "id": "kctbh9vrtdwd",
+    "status_description": "All Systems Operational",
+    "status_indicator": "none"
+  }
+}
