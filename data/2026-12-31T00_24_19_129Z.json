@@ -1,0 +1,253 @@
+{
+  "incident": {
+    "components": [
+      {
+        "created_at": "2019-11-13T18:02:19.432Z",
+        "description": "Workflows, Compute and Orchestration for GitHub Actions",
+        "group_id": null,
+        "id": "br0l2tvcx85d",
+        "name": "Actions",
+        "page_id": "kctbh9vrtdwd",
+        "position": 7,
+        "showcase": true,
+        "start_date": null,
+        "status": "operational",
+        "updated_at": "2026-12-31T00:19:06.263Z"
+      }
+    ],
+    "created_at": "2026-12-30T20:05:27.813Z",
+    "id": "7tc25rmr251l",
+    "impact": "minor",
+    "impact_override": "minor",
+    "incident_updates": [
+      {
+        "affected_components": [
+          {
+            "code": "br0l2tvcx85d",
+            "name": "Actions",
+            "new_status": "operational",
+            "old_status": "degraded_performance"
+          }
+        ],
+        "body": "This incident has been resolved. Thank you for your patience and understanding as we addressed this issue. A detailed root cause analysis will be shared as soon as it is available.",
+        "created_at": "2026-12-31T00:19:06.319Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-31T00:19:06.319Z",
+        "id": "3m857w493qvp",
+        "incident_id": "7tc25rmr251l",
+        "status": "resolved",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-31T00:19:06.319Z",
+        "wants_twitter_update": false
+      },
+      {
+        "affected_components": [
+          {
+            "code": "br0l2tvcx85d",
+            "name": "Actions",
+            "new_status": "degraded_performance",
+            "old_status": "degraded_performance"
+          }
+        ],
+        "body": "Most users should now be fully recovered. The backlog has cleared on all but one partition. Some GitHub Actions jobs may still experience delayed start times while the remaining backlog clears.",
+        "created_at": "2026-12-31T00:11:24.725Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-31T00:11:24.725Z",
+        "id": "5dxsv3pnwlb1",
+        "incident_id": "7tc25rmr251l",
+        "status": "investigating",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-31T00:11:24.725Z",
+        "wants_twitter_update": false
+      },
+      {
+        "affected_components": [
+          {
+            "code": "br0l2tvcx85d",
+            "name": "Actions",
+            "new_status": "degraded_performance",
+            "old_status": "degraded_performance"
+          }
+        ],
+        "body": "We’re continuing to see recovery in GitHub Actions job startup times as the queue of waiting jobs continues to drain. Until the queue is cleared, some jobs may still take longer than usual to start.",
+        "created_at": "2026-12-30T23:38:05.296Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-30T23:38:05.296Z",
+        "id": "8cqhj92rdj64",
+        "incident_id": "7tc25rmr251l",
+        "status": "investigating",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-30T23:55:03.361Z",
+        "wants_twitter_update": false
+      },
+      {
+        "affected_components": [
+          {
+            "code": "br0l2tvcx85d",
+            "name": "Actions",
+            "new_status": "degraded_performance",
+            "old_status": "degraded_performance"
+          }
+        ],
+        "body": "Some GitHub Actions jobs may still experience delays before runners are assigned. We are continuing to roll out a mitigation broadly and are seeing faster run starts on pods where it has been applied.",
+        "created_at": "2026-12-30T22:56:51.544Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-30T22:56:51.544Z",
+        "id": "nrgzbq9kfjwk",
+        "incident_id": "7tc25rmr251l",
+        "status": "investigating",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-30T22:56:51.544Z",
+        "wants_twitter_update": false
+      },
+      {
+        "affected_components": [
+          {
+            "code": "br0l2tvcx85d",
+            "name": "Actions",
+            "new_status": "degraded_performance",
+            "old_status": "degraded_performance"
+          }
+        ],
+        "body": "Some GitHub Actions jobs may still experience delays before runners are assigned. We’ve successfully tested a mitigation at small scale and are rolling it out more broadly. We’re monitoring its impact as the rollout progresses.",
+        "created_at": "2026-12-30T22:21:11.150Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-30T22:21:11.150Z",
+        "id": "vp2pjm6wbgvr",
+        "incident_id": "7tc25rmr251l",
+        "status": "investigating",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-30T22:21:11.150Z",
+        "wants_twitter_update": false
+      },
+      {
+        "affected_components": [
+          {
+            "code": "br0l2tvcx85d",
+            "name": "Actions",
+            "new_status": "degraded_performance",
+            "old_status": "degraded_performance"
+          }
+        ],
+        "body": "We have identified a cause for the delayed GitHub Actions runner assignments and we are rolling out a mitigation.",
+        "created_at": "2026-12-30T21:27:37.747Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-30T21:27:37.747Z",
+        "id": "c2sp5xq71847",
+        "incident_id": "7tc25rmr251l",
+        "status": "investigating",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-30T21:27:37.747Z",
+        "wants_twitter_update": false
+      },
+      {
+        "affected_components": [
+          {
+            "code": "br0l2tvcx85d",
+            "name": "Actions",
+            "new_status": "degraded_performance",
+            "old_status": "degraded_performance"
+          }
+        ],
+        "body": "We are investigating similar impact to standard runners along with self-hosted and larger runners.<br /><br />Delayed runner assignments are caused by a backlog of runner update events awaiting processing. Part of the mitigation of the Actions incident earlier today increased volume of runner update events. The consumers of those events were unable to keep up with the increased event production rate until the source of the increased event production was disabled at 19:36 UTC. Consumers are slowly catching up while we continue to evaluate options to accelerate event processing for faster full mitigation.",
+        "created_at": "2026-12-30T20:53:41.118Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-30T20:53:41.118Z",
+        "id": "g7b7hc0h3tqk",
+        "incident_id": "7tc25rmr251l",
+        "status": "investigating",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-30T20:53:41.118Z",
+        "wants_twitter_update": false
+      },
+      {
+        "affected_components": [
+          {
+            "code": "br0l2tvcx85d",
+            "name": "Actions",
+            "new_status": "degraded_performance",
+            "old_status": "degraded_performance"
+          }
+        ],
+        "body": "We are investigating reports of run start delays for self-hosted and larger runners for Actions. We have applied a mitigation and are investigating opportunities to accelerate recovery.",
+        "created_at": "2026-12-30T20:10:16.582Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-30T20:10:16.582Z",
+        "id": "y0l02hdtc884",
+        "incident_id": "7tc25rmr251l",
+        "status": "investigating",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-30T20:10:16.582Z",
+        "wants_twitter_update": false
+      },
+      {
+        "affected_components": [
+          {
+            "code": "br0l2tvcx85d",
+            "name": "Actions",
+            "new_status": "degraded_performance",
+            "old_status": "operational"
+          }
+        ],
+        "body": "We are investigating reports of degraded performance for Actions",
+        "created_at": "2026-12-30T20:05:28.026Z",
+        "custom_tweet": null,
+        "deliver_notifications": true,
+        "display_at": "2026-12-30T20:05:28.026Z",
+        "id": "pj4njf1394zd",
+        "incident_id": "7tc25rmr251l",
+        "status": "investigating",
+        "tweet_id": null,
+        "twitter_updated_at": null,
+        "updated_at": "2026-12-30T20:05:28.026Z",
+        "wants_twitter_update": false
+      }
+    ],
+    "metadata": {},
+    "monitoring_at": null,
+    "name": "Run start delays for Actions runners",
+    "page_id": "kctbh9vrtdwd",
+    "postmortem_body": null,
+    "postmortem_body_last_updated_at": null,
+    "postmortem_ignored": false,
+    "postmortem_notified_subscribers": false,
+    "postmortem_notified_twitter": false,
+    "postmortem_published_at": null,
+    "reminder_intervals": null,
+    "resolved_at": "2026-12-31T00:19:06.319Z",
+    "scheduled_auto_completed": false,
+    "scheduled_auto_in_progress": false,
+    "scheduled_for": null,
+    "scheduled_remind_prior": false,
+    "scheduled_reminded_at": null,
+    "scheduled_until": null,
+    "shortlink": "https://stspg.io/8nth7qgx66br",
+    "started_at": "2026-12-30T20:05:27.803Z",
+    "status": "resolved",
+    "updated_at": "2026-12-31T00:19:06.360Z"
+  },
+  "meta": {
+    "generated_at": "2026-12-31T00:24:19.129Z"
+  },
+  "page": {
+    "id": "kctbh9vrtdwd",
+    "status_description": "All Systems Operational",
+    "status_indicator": "none"
+  }
+}
